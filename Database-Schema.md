@@ -16,3 +16,14 @@ Attributes that we are able to get from the Google Play Store:
 * In-app-products
 * Permissions List
 
+### Review Attributes
+* Name of Reviewer (and ID which can be extracted from html)
+* Date
+* Message Title
+* Message
+* Number of Stars
+
+### Points worth noting
+* Reviews can be thumbsed up or down for "helpfulness"
+* Reviews can be sorted by helpfulness
+* Reviews can be filtered by version. Either "latest version" or all "versions"
