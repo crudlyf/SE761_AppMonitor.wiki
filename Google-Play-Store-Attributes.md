@@ -1,5 +1,5 @@
 Attributes that we are able to get from the Google Play Store:
-## General Attributes
+### General Attributes
 
 * Developer Name
 * Category
@@ -11,7 +11,7 @@ Attributes that we are able to get from the Google Play Store:
 * Size
 * Current Version
 * Android version required
-* Number of installs
+* Number of installs (approximate)
 * Interactive Elements
 * In-app-products
 * Permissions List
